@@ -1,0 +1,20 @@
+<launch>
+    <include file="$(find-pkg-share nubot)/launch/simulate.launch.xml">
+        <arg name="world" value="nubot_simple.sdf" />
+        <arg name="use_rviz" value="false" />
+    </include>
+
+    <include file="$(find-pkg-share slam_toolbox)/launch/online_async_launch.py">
+        <arg name="use_sim_time" value="true" />
+    </include>
+
+    <include file="$(find-pkg-share nav2_bringup)/launch/bringup_launch.py">
+        <arg name="use_sim_time" value="true" />
+        <arg name="slam" value="true" />
+        <arg name="params_file" value="$(find-pkg-share nubot_nav)/config/nav2_params.yaml" />
+    </include>
+
+    <node pkg="rviz2" exec="rviz2" args="-d $(find-pkg-share nubot_nav)/nubot.rviz -f map">
+        <param name="use_sim_time" value="true" />
+    </node>
+</launch>
