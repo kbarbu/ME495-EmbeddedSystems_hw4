@@ -4,10 +4,6 @@
         <arg name="use_rviz" value="false" />
     </include>
 
-    <include file="$(find-pkg-share slam_toolbox)/launch/online_async_launch.py">
-        <arg name="use_sim_time" value="true" />
-    </include>
-
     <include file="$(find-pkg-share nav2_bringup)/launch/bringup_launch.py">
         <arg name="use_sim_time" value="true" />
         <arg name="slam" value="true" />

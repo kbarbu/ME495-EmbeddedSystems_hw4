@@ -1,0 +1,7 @@
+<launch>
+    <include file="$(find-pkg-share nubot_nav)/launch/manual_explore.launch.xml" />
+
+    <node pkg="nubot_nav" exec="explore" name="explore">
+        <param name="use_sim_time" value="true" />
+    </node>
+</launch>
