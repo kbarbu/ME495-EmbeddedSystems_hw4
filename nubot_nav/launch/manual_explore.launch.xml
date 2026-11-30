@@ -1,6 +1,6 @@
 <launch>
     <include file="$(find-pkg-share nubot)/launch/simulate.launch.xml">
-        <arg name="world" value="nubot_world.sdf" />
+        <arg name="world" value="nubot_simple.sdf" />
         <arg name="use_rviz" value="false" />
     </include>
 
