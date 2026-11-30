@@ -55,7 +55,7 @@ class explore(Node):
             if path is None:
                 continue
 
-            # The smoothed path also checks for collisions
+            # The smoothed path
             if self.nav.smoothPath(path, smoother_id='simple_smoother',
                                    check_for_collision=False) is None:
                 continue
