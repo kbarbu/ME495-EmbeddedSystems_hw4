@@ -1,0 +1,20 @@
+[1]
+Claude Sonnet, Anthropic, 5.5 - High (Used on 11/13) : [Partial] Transcript: transcripts/Citation_1.png
+    Prompt: "Make sure to set a parameter to increase the footprint of the robot so that it encompasses the whole robot
+    You may use a circular approximation of the robot - how do I do this?"
+I then rounded the AIs answer.
+
+[2]
+https://github.com/SteveMacenski/slam_toolbox/tree/lyrical
+Used on 11/13
+Used to understand slam_toolbox better
+
+[3]
+https://docs.nav2.org/lyrical/configuration_and_development/simple_commander_api/simple_commander_api/
+Used on 11/28
+Used for getting a basic structure for the nav2 simple commander api. Copied and then modified the example code.
+
+[4]
+https://github.com/ros-navigation/navigation2/tree/lyrical/nav2_simple_commander
+Used on 11/28
+Used to understand how to use the api with the demos
