@@ -12,7 +12,7 @@ Simulates a robot in Gazebo and Rviz. An explore node maps the robot's world and
 
 4. Here is a video of the robot with autonomous exploration
 
-   https://github.com/user-attachments/assets/63c769ec-27ad-48a3-b47c-a90acc7d93c3
+   https://github.com/user-attachments/assets/0f3986ba-72ec-489a-9a46-8d65fdc53d3d
 
 ## Exploration Algorithm
 I chose **random exploration**. The `explore` node uses the Nav2 Simple Commander API. 
