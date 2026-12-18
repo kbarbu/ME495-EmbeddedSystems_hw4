@@ -8,7 +8,7 @@ Simulates a robot in Gazebo and Rviz. An explore node maps the robot's world and
 2. Use `ros2 launch nubot_nav explore.launch.xml` to automatically explore the map.
 3. Here is a video of the robot when being manually controlled
 
-   https://github.com/user-attachments/assets/e824c9bf-8ded-4847-9d19-fefbd0658de1
+   https://github.com/user-attachments/assets/d18dbcc0-c77e-47e2-b476-a378374bb600
 
 4. Here is a video of the robot with autonomous exploration
 
